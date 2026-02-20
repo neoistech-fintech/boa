@@ -12,3 +12,5 @@ echo "boa_user8"
 echo "boa_user9"
 echo "boa_user10"
 echo "boa offers free ticket to dubai"
+kalifat
+john
